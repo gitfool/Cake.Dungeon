@@ -60,7 +60,7 @@ jobs:
         uses: actions/setup-dotnet@v6.1.0
         with:
           # renovate: datasource=dotnet depName=dotnet-sdk
-          dotnet-version: 11.0.100
+          dotnet-version: 11.0.101
 
       - name: Cache packages
         uses: actions/cache@v6.1.0
@@ -86,7 +86,7 @@ jobs:
         uses: actions/setup-dotnet@v6.1.0
         with:
           # renovate: datasource=dotnet depName=dotnet-sdk
-          dotnet-version: 11.0.100
+          dotnet-version: 11.0.101
 
       - name: Cache packages
         uses: actions/cache@v6.1.0
@@ -112,7 +112,7 @@ jobs:
         uses: actions/setup-dotnet@v6.1.0
         with:
           # renovate: datasource=dotnet depName=dotnet-sdk
-          dotnet-version: 11.0.100
+          dotnet-version: 11.0.101
 
       - name: Cache packages
         uses: actions/cache@v6.1.0
