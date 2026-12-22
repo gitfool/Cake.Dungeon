@@ -13,9 +13,9 @@
       },
       "NuGetizer": {
         "type": "Direct",
-        "requested": "[1.5.2, )",
-        "resolved": "1.5.2",
-        "contentHash": "4CZ+3OSWlDPPVJ/WYxHvini3ci7gu7LlsRJF3SvJEv8NKnmIbBiNshgxrAPQ7nqrponfb1GPDV/C4Npx7pa6lg==",
+        "requested": "[1.6.1, )",
+        "resolved": "1.6.1",
+        "contentHash": "6md4yypgLSFeMNIF/0xBK04DrlkNvg6B3zwIcWcb8RnjCuEjTMMPeC7dpNVh1xsNpD7D2a6N/IngbLJ2B/VZdg==",
         "dependencies": {
           "Readme": "1.2.0"
         }
